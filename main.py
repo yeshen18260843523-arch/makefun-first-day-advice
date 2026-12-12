@@ -2,7 +2,7 @@
 
 import os
 
-SENTENCE = "Write it down or it didn't happen: on day one, log what 'done' means, who approves it, and every assumption — then verify before you act."
+SENTENCE = "On day one, assume your memory is lying: write down what you were told, then verify it against the source before you touch anything."
 
 
 def validate(text):
@@ -24,6 +24,8 @@ def validate(text):
         raise ValueError('entry must contain "day one"')
     if "verify" not in text:
         raise ValueError('entry must contain "verify"')
+    if "memory is lying" not in text:
+        raise ValueError('entry must contain "memory is lying"')
     text.encode("utf-8")
     return True
 
